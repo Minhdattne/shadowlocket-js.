@@ -6,7 +6,7 @@ const mapping = {
 var ua = $request.headers["User-Agent"] || $request.headers["user-agent"];
 var obj = JSON.parse($response.body);
 
-obj.Attention = "Mã code do MinhDat-IVC tự thiết lập xin đừng chia sẻ cho người khác hoặc bán, Xin Cảm Ơn!";
+obj.Attention = "Mã code do MinhDat-IVC tự viết xin đừng chia sẻ cho người khác hoặc bán, Xin Cảm Ơn!";
 
 var locket02 = {
   is_sandbox: false,
